@@ -12,6 +12,9 @@ with a pen over an unstarted 9 a.m. deadline), and a single payoff
 that turns 'meal prep' into a cry for help with seasoning. Drafts
 about unwashed mugs and edible snooze buttons were cut as stock; the
 pen carries the specific disaster and the seasoning line lands last.
+Revision after the first local check: the review text itself was
+kept, since every shorter draft cut either the pen or the deadline
+that makes the seasoning payoff land.
 """
 
 import os
